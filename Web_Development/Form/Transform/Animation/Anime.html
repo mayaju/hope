@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      .slide-box{
+        width: 100px;
+        height: 100px;
+        background-color: rgb(70, 131, 180);
+        animation-name: slidein;
+        animation-duration: 3s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease-in-out;
+        animation-fill-mode: forwards;
+
+      }
+      @keyframes slidein {
+          from{
+              transform: translateX(-200px);
+              opacity: 0;
+          }
+          to{
+            transform: translate(0);
+            opacity: 1;
+          }
+      }
+      .ball{
+        width: 50px;
+        height: 50px;
+        background-color: rgb(255, 0, 0);
+        border-radius: 50%;
+        animation:bounce 2s infinite ease-in-out;
+        position: relative;
+      }
+      @keyframes bounce {
+           0% {
+               top: 0;
+
+
+           }
+           50%{top :100px}
+           100%{top: 0;}
+      }
+      .color-box{
+        width: 100px;
+        height: 100px;
+        animation: colorchange 4s infinite;
+
+
+      }
+      @keyframes colorchange {
+        0%{
+            background-color: red;
+            font-size: large;
+
+        }
+        50%{
+          background-color: yellow;
+
+
+        }
+        75%{
+             background-color: purple;
+
+        }
+        100%{background-color: black;}
+      }
+      .loader{
+        width: 50px;
+        height: 50px;
+        border: 5px solid lightgray;
+        border-top: 5px solid blue;
+        border-radius: 50%;
+        animation:  spin 1s linear infinite;
+      }
+      @keyframes spin {
+         from{transform: rotate(0deg);}
+
+         to{transform: rotate(360deg);}
+      }
+      .typing{
+        width: 22ch;
+        white-space:  nowrap;
+        overflow: hidden;
+        border-right: 2px solid black;
+        animation: typing 4s steps(22),
+        blink 0.7s step-end infinite alternate;
+
+      }
+      @keyframes typing {
+          from{width: 0;}
+          to{width: 22ch;}
+      }
+      @keyframes blink {
+          50%{
+              background-color: transparent;
+          }
+      }
+    </style>
+</head>
+<body>
+    <div class="slide-box"></div>
+    <h1> bouncing ball</h1>
+      <div class="ball"></div>
+      <h1>Color</h1>
+      <div class="color-box"></div>
+      <h1>Rotating Loader</h1>
+      <div class="loader"></div>
+      <h1>Text Typing Effect</h1>
+      <div class="typing">
+        I am learning css animation
+      </div>
+
+
+</body>
+</html>

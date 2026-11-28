@@ -1,0 +1,40 @@
+body{
+    background-color: blue
+}
+.form-main{
+    width: 600px;
+    height: 500px;
+    background-color: white;
+    align-items: center;
+    margin-left: 250px;
+    margin-top: 50px;
+}
+h1{
+     font-size: 20px;
+     text-align: center;
+     padding-top: 30px;
+     padding-left: 70px;
+     font-family: san-serif;
+}
+.total{
+    display: flex;
+    justify-content: space-around;
+}
+label{
+    font-size: 12px;
+
+}
+.label1{
+    padding-left: 25px;
+    font-weight: 200;
+}
+input{
+    width: 200px;
+}
+.input1{
+    margin-left: 27px;
+    height: 30px;
+}
+.input1::placeholder{
+    padding-left: 10px;
+}

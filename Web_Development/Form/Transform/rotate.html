@@ -1,0 +1,88 @@
+   <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rotate Function</title> <link rel="stylesheet" href="style.css">
+<style>
+    div{
+        width: 300px;
+        height: 100px;
+        background-color: #6b2222;
+        border: 1px solid black;
+    }
+    div#MyDiv{
+        transform: div(60deg);
+    
+    }
+     
+ /* 1. ScaleX */
+ #scaleX {
+    transform: scaleX(2);
+ }
+
+ /* 2. ScaleY */
+ #scaleY {
+    transform:  scaleY(2);
+ }
+
+ /* 3. Scale */
+ #scale {
+     transform: scale(1.5);
+ }
+
+ /* 4. SkewX */
+ #skewX {
+     transform: skewX(30deg);
+ }
+
+ /* 5. SkewY */
+ #skewY {
+     transform: skewY(30deg);
+ }
+
+ /* 6. Skew */
+ #skew {
+     transform: skew(20deg,  10deg);
+ }
+
+ /* 7. Matrix */
+ #matrix {
+     transform: matrix(1, 0, 0, 1, 50, 0);
+ }
+    </style>
+</head>
+<body>
+    <!-- The rotate function rotates an element clockwise or counter- clockwise
+     to a given degree -->
+     <div> normal div</div>
+     <div id="myDiv">
+        rotated div
+     </div>
+     
+        <div id="scaleX">Scalex</div>
+        <!-- ScaleY -->
+        <div id="scaleY">ScaleY</div>
+        <!-- scale -->
+        <div  id="scale">Scale</div>
+        <!-- skewX -->
+        <div id="skewX">SkewX</div>
+        <!-- skewY -->
+        <div id="skewY">SkewY</div>
+        <!-- skew -->
+        <div id="skew">Skew</div>
+        <!-- matrix -->
+         <div id="matrix">Matrix</div>
+
+     <!--Assignment-->
+     <!--work on the following
+     1. scalex
+     2. Scaley
+     3. Scale
+     4. skewX
+     5. skewY
+     6. skew
+     7. matrix-->
+
+</body>
+</html>
